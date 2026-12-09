@@ -10,6 +10,8 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 st.set_page_config(page_title="DebugDesk AI", page_icon="🛠️", layout="wide")
+from theme import apply_theme
+apply_theme()
 
 st.title("🛠️ DebugDesk AI")
 st.caption("Turn error logs and code context into a practical debugging plan.")
